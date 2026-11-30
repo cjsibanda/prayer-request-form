@@ -16,8 +16,8 @@ export default function PrayerRequestForm() {
                       id="name"
                       name="name"
                       required
-                      minLength={4}
-                      maxLegth={100}
+                      minLength={6}
+                      maxLegth={120}
                       autoComplete="name"
                     />
                 </div>
