@@ -1,5 +1,5 @@
 /**********************************************
-* CJ 11/16/2026
+* CJ 11/30/2026
 * CSS Styling for Header and PrayerRequestForm
 *
 **********************************************/
@@ -41,14 +41,14 @@ body {
     margin: 40px auto;
     padding: 30px;
     background-color: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
 }
 
 /* Form heading */
 .form-container h2 {
     text-align: center;
-    color: #354f53;
+    color: #354f52;
     margin-top: 0;
     margin-bottom: 8px;
     font-size: 24px;
