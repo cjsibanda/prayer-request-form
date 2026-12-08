@@ -1,5 +1,5 @@
 /************************************
-* CJ 11/19/2026
+* CJ 12/08/2026
 * PrayerRequestForm.js
 * has form with name, email, request
 *************************************/
@@ -7,7 +7,7 @@ export default function PrayerRequestForm() {
     return (
         <section className="form-container">
             <h2>Submit a Request</h2>
-            <p>Tell us what's on your heart..</p>
+            <p>Tell us what is on your heart..</p>
             <form>
                 <div>
                     <label>Full Name</label>
@@ -16,8 +16,8 @@ export default function PrayerRequestForm() {
                       id="name"
                       name="name"
                       required
-                      minLength={6}
-                      maxLegth={120}
+                      minLength={7}
+                      maxLegth={100}
                       autoComplete="name"
                     />
                 </div>
