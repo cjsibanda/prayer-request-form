@@ -8,7 +8,7 @@ export default function Header() {
           <div className="header-content">
             <h1>Request Form</h1>
             <p>
-                Fill out the form below
+                Fill out the form details below
             </p>
           </div>
         </header>
